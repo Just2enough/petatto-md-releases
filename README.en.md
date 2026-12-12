@@ -10,6 +10,8 @@ A Windows desktop app that pins Markdown files (.md files) from your Obsidian va
 
 🌐 **Product site**: <https://just2enough.github.io/petatto-md-site/>
 
+🆕 **What's new**: <https://just2enough.github.io/petatto-md-site/whatsnew.html>
+
 ## Privacy
 
 Petatto.md **does not collect, transmit, or store any telemetry, usage data, or analytics. All data stays on your machine.**
@@ -31,6 +33,10 @@ Starting with v0.1.1, update checks are provided via `tauri-plugin-updater`. Thi
 **Edit mode**
 
 ![Edit mode](docs/screenshots/post_it_edit.png)
+
+**Collapsed notes** (the top two are collapsed to just their title bars)
+
+![Collapsed notes](docs/screenshots/post_it_collapsed.png)
 
 ## Requirements
 
@@ -162,7 +168,8 @@ Put a single **empty, extensionless file named `.petatto-ignore`** inside the fo
 | Operation | How |
 |---|---|
 | Move | Drag the header |
-| Resize | Drag the edges/corners (min 180×80px) |
+| Resize | Drag the edges/corners (min 180×80px; not available while collapsed) |
+| Collapse / expand | Click the collapse button (a down arrow) in the header — the note shrinks to just its title bar; click again to restore its size. While collapsed, editing the body, renaming, changing the font size, and resizing are unavailable (moving, changing color, and × still work) |
 | Change color | Click the color button in the header — cycles through the 4 colors of the current palette (Milky / Vivid / Dark) |
 | Change font size | Click the `A±` button in the header — popover `▲ Size N/5 ▼` provides 5 steps |
 | Rename file | Double-click the file name in the header — inline edit (Enter to confirm, Esc to cancel) |
@@ -171,6 +178,8 @@ Put a single **empty, extensionless file named `.petatto-ignore`** inside the fo
 | Toggle checkbox | Click `- [ ]` / `- [x]` |
 | Click URL | Click http/https URLs in the body — opens in your default browser |
 | Close (= unpin) | Click the **"×"** button in the header |
+
+> If you have increased "Text size" in Windows (Settings → Accessibility), only the body text of a note follows that setting. The header, padding, and notifications are shown at the standard size.
 
 ### Supported Markdown Elements
 
@@ -203,7 +212,7 @@ Elements rendered in view mode:
 
 | Type | Path |
 |---|---|
-| Note positions, sizes, colors, font size (DB) | `%LOCALAPPDATA%\com.just2enough.petatto-md\petatto.sqlite` |
+| Note positions, sizes, colors, font size, collapsed state (DB) | `%LOCALAPPDATA%\com.just2enough.petatto-md\petatto.sqlite` |
 | Logs | `%LOCALAPPDATA%\com.just2enough.petatto-md\logs\petatto.log` (5MB × 5 generations rotated) |
 
 The DB and logs live under the same parent folder. Click **"Open data folder"** in the main window to open this folder in Explorer (for bug reports; see "Troubleshooting & Crash Reports" below).
@@ -227,6 +236,7 @@ Petatto.md **does not send crash reports automatically** (zero-telemetry policy)
 
 - **No notes shown**: Check that the vault is set correctly (Main window → vault card). Make sure files have `petatto-md: true` in the frontmatter.
 - **A note went off-screen**: Use **"Gather all to center"** or **"Bring all to front"** in the tray menu (or **left-click** the tray icon to bring them to the front).
+- **A note shows an error instead of its body**: The md can't be read (another app has it locked, a cloud-synced file is offline, etc.). The note's position and color are kept. Once the file is readable again, press **"Rescan"** in the main window to reload it. While it can't be read, "×" (unpin) doesn't work either (to get the note out of the way, hide it from the note list in the tray menu).
 - **Old notes remain after vault change**: Restart the app (prompted by the main window).
 - **SmartScreen warning**: When you first double-click the MSI, "**Windows によって PC が保護されました**" (Windows protected your PC) appears. Click **"詳細情報"** (More info) → **"実行"** (Run anyway). Because the MSI is not code-signed, the publisher field shows **"不明な発行元"** (Unknown publisher) — use at your own risk.
 
