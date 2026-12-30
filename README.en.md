@@ -178,6 +178,7 @@ Put a single **empty, extensionless file named `.petatto-ignore`** inside the fo
 | Toggle checkbox | Click `- [ ]` / `- [x]` |
 | Click URL | Click http/https URLs in the body — opens in your default browser |
 | Close (= unpin) | Click the **"×"** button in the header |
+| Right-click menu | Right-click a note — collapse / expand, change color, open settings, help (official site), and unpin. "Copy" also appears when text in the body is selected (over the input field while editing the body or renaming the file, the usual editing menu appears instead) |
 
 > If you have increased "Text size" in Windows (Settings → Accessibility), only the body text of a note follows that setting. The header, padding, and notifications are shown at the standard size.
 
