@@ -22,21 +22,21 @@ Starting with v0.1.1, update checks are provided via `tauri-plugin-updater`. Thi
 
 **Sticky notes (3 palettes — Milky / Vivid / Dark — 4 colors each)**
 
-![Milky palette](docs/screenshots/post_it_milky.png)
-![Vivid palette](docs/screenshots/post_it_vivid.png)
-![Dark palette](docs/screenshots/post_it_dark.png)
+![Milky palette](screenshots/post_it_milky.png)
+![Vivid palette](screenshots/post_it_vivid.png)
+![Dark palette](screenshots/post_it_dark.png)
 
 **Main window** (Vault / Sticky notes / Appearance / Language / Maintenance)
 
-![Main window](docs/screenshots/main_en.png)
+![Main window](screenshots/main_en.png)
 
 **Edit mode**
 
-![Edit mode](docs/screenshots/post_it_edit.png)
+![Edit mode](screenshots/post_it_edit.png)
 
 **Collapsed notes** (the top two are collapsed to just their title bars)
 
-![Collapsed notes](docs/screenshots/post_it_collapsed.png)
+![Collapsed notes](screenshots/post_it_collapsed.png)
 
 ## Requirements
 
@@ -50,7 +50,7 @@ Starting with v0.1.1, update checks are provided via `tauri-plugin-updater`. Thi
 2. Double-click the installer.
 3. If SmartScreen warns you (the warning is displayed in Japanese: "**Windows によって PC が保護されました**" / "Microsoft Defender SmartScreen は認識されないアプリの起動を停止しました"), click **"詳細情報"** (More info) → **"実行"** (Run anyway). Because the MSI is not code-signed, the publisher field shows **"不明な発行元"** (Unknown publisher) — this is expected (use at your own risk).
 
-   ![SmartScreen warning (actual screen)](docs/screenshots/windows_warning.png)
+   ![SmartScreen warning (actual screen)](screenshots/windows_warning.png)
 4. Follow the wizard (default install path: `C:\Program Files\Petatto-md\`).
 5. Launch **Petatto.md** from the Start menu (Apps & Features and the Start menu show `Petatto-md`; the running window title is `Petatto.md`).
 
@@ -97,7 +97,7 @@ To change vaults later, click **"Change vault..."** in the vault card of the mai
 Right-click the Petatto.md tray icon → **"New sticky note..."** → pick a Markdown file from your vault.
 The `petatto-md: true` flag is automatically inserted into the file's frontmatter.
 
-![Tray menu](docs/screenshots/tasktray_en.png)
+![Tray menu](screenshots/tasktray_en.png)
 
 ### Method 2: Edit the frontmatter directly (in Obsidian)
 
@@ -123,7 +123,7 @@ When you want to put a fresh note on your desktop right now, you can do everythi
 
 Right-click the Petatto.md tray icon → **"New md file..."** to open the popup.
 
-![New md file popup](docs/screenshots/new_md_en.png)
+![New md file popup](screenshots/new_md_en.png)
 
 1. Enter a **file name** (`.md` is added automatically)
 2. **Save to** defaults to the vault root. Click **"Change..."** to pick another folder inside the vault (the choice is not remembered — the next time you open the popup it starts from the vault root again)

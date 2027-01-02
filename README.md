@@ -22,21 +22,21 @@ v0.1.1 から `tauri-plugin-updater` による更新確認機能を導入して�
 
 **付箋（ミルキー / ビビッド / ダークの 3 パレット、各 4 色循環）**
 
-![ミルキーパレット](docs/screenshots/post_it_milky.png)
-![ビビッドパレット](docs/screenshots/post_it_vivid.png)
-![ダークパレット](docs/screenshots/post_it_dark.png)
+![ミルキーパレット](screenshots/post_it_milky.png)
+![ビビッドパレット](screenshots/post_it_vivid.png)
+![ダークパレット](screenshots/post_it_dark.png)
 
 **メインウィンドウ**（vault / 付箋 / 外観 / 言語 / メンテナンス）
 
-![メインウィンドウ](docs/screenshots/main.png)
+![メインウィンドウ](screenshots/main.png)
 
 **編集モード**
 
-![編集モード](docs/screenshots/post_it_edit.png)
+![編集モード](screenshots/post_it_edit.png)
 
 **折りたたみ**（上の 2 枚はタイトルの帯だけに折りたたんだ付箋）
 
-![折りたたんだ付箋](docs/screenshots/post_it_collapsed.png)
+![折りたたんだ付箋](screenshots/post_it_collapsed.png)
 
 ## 動作環境
 
@@ -50,7 +50,7 @@ v0.1.1 から `tauri-plugin-updater` による更新確認機能を導入して�
 2. ダブルクリックでインストーラ起動
 3. SmartScreen の警告画面（「**Windows によって PC が保護されました**」「Microsoft Defender SmartScreen は認識されないアプリの起動を停止しました」）が出るので、「**詳細情報**」→「**実行**」で続行。コード署名していないため発行元欄は「**不明な発行元**」と表示されますが想定通りです（自己責任の前提）
 
-   ![SmartScreen 警告画面（実機）](docs/screenshots/windows_warning.png)
+   ![SmartScreen 警告画面（実機）](screenshots/windows_warning.png)
 4. ウィザードに従ってインストール（既定で `C:\Program Files\Petatto-md\`）
 5. スタートメニューから **Petatto.md** を起動（Apps & Features や Start メニューの表示は `Petatto-md`、起動後のウィンドウタイトルは `Petatto.md`）
 
@@ -95,7 +95,7 @@ vault を変更したい場合は、メインウィンドウの **vault カー�
 タスクトレイの Petatto.md アイコンを右クリック → 「**新規付箋化...**」→ vault 内の md を選択。
 選んだ md の frontmatter に `petatto-md: true` が自動で書き込まれます。
 
-![タスクトレイメニュー](docs/screenshots/tasktray.png)
+![タスクトレイメニュー](screenshots/tasktray.png)
 
 ### 方法 2: frontmatter に直接書く（Obsidian 側）
 
@@ -121,7 +121,7 @@ petatto-md: true
 
 タスクトレイの Petatto.md アイコンを右クリック → 「**新規md作成...**」でポップアップが開きます。
 
-![新規md作成ポップアップ](docs/screenshots/new_md.png)
+![新規md作成ポップアップ](screenshots/new_md.png)
 
 1. **ファイル名**を入力します（`.md` は自動で付きます）
 2. **保存先**は既定で vault のルートです。「**変更...**」で vault 内の別フォルダを選べます（保存先を記憶する設定はなく、次に開いたときは vault のルートに戻ります）
